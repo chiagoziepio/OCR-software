@@ -1,0 +1,6 @@
+[submodule "ocr-main-app"]
+	path = ocr-main-app
+	url = https://github.com/chiagoziepio/ocr-main-app.git
+[submodule "ocr-microservice"]
+	path = ocr-microservice
+	url = https://github.com/chiagoziepio/ocr-microservice.git
